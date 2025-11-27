@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Montserrat', 'Roboto', Arial, sans-serif;
+  background: #F7FAF9;
+  color: #23272F;
+  min-height: 100vh;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+.main-wrapper {
+  width: 100vw;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #e3f6fc 0%, #f7faf9 100%);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+body, html, #root {
+  width: 100vw;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+
+@media (max-width: 900px) {
+  .main-wrapper {
+    padding: 0;
+  }
+  section {
+    min-height: 80vh;
+    padding: 2rem 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .main-wrapper {
+    padding: 0;
+  }
+  section {
+    min-height: 70vh;
+    padding: 1rem 0;
+  }
+}

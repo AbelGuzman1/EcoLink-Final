@@ -1,0 +1,153 @@
+.contact {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(120deg, #A8E6CF 0%, #B3E0F2 100%);
+  overflow: hidden;
+}
+.contact__parallax {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+.contact__contentWrapper {
+  position: relative;
+  z-index: 2;
+  background: rgba(255,255,255,0.95);
+  border-radius: 24px;
+  padding: 2.5rem 2rem;
+  max-width: 950px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(30,144,255,0.08);
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 2.5rem;
+}
+.contact__formSide {
+  flex: 1 1 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 300px;
+  max-width: 420px;
+}
+.contact__mapSide {
+  flex: 2 1 600px;
+  min-width: 320px;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 320px;
+  box-shadow: 0 8px 32px rgba(30,144,255,0.13);
+  border-radius: 22px;
+  background: #f3fafd;
+  overflow: hidden;
+  padding: 0.5rem;
+}
+.contact__mapSide iframe {
+  width: 100%;
+  height: 520px;
+  min-height: 420px;
+  border: none;
+  border-radius: 16px;
+  background: #e3f6fc;
+  box-shadow: 0 2px 12px #1e90ff18;
+  display: block;
+}
+.contact__title {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2ECC71;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+.contact__form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.contact__input, .contact__textarea {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  background: #f5f5f5;
+  resize: none;
+}
+.contact__button {
+  background: #1E90FF;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 24px rgba(30,144,255,0.15);
+  transition: background 0.2s, transform 0.2s;
+}
+.contact__button:hover {
+  background: #2ECC71;
+  transform: translateY(-2px) scale(1.04);
+}
+.contact__socials {
+  display: flex;
+  gap: 1.1rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.contact__icon {
+  font-size: 2.2rem;
+  color: #1E90FF;
+  background: #f3fafd;
+  border-radius: 50%;
+  padding: 0.55em;
+  box-shadow: 0 2px 8px rgba(30,144,255,0.08);
+  border: 1.5px solid #e3f6fc;
+  transition: color 0.2s, background 0.2s, transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact__icon:hover {
+  color: #2ECC71;
+  background: #e3f6fc;
+  transform: scale(1.13);
+  box-shadow: 0 4px 16px #2ecc7130;
+}
+@media (max-width: 900px) {
+  .contact__contentWrapper {
+    flex-direction: column;
+    max-width: 98vw;
+    padding: 1.2rem 0.5rem;
+    gap: 1.2rem;
+  }
+  .contact__formSide, .contact__mapSide {
+    max-width: 100vw;
+    min-width: 0;
+    height: auto;
+  }
+  .contact__mapSide {
+    min-height: 220px;
+    padding: 0.2rem;
+  }
+  .contact__mapSide iframe {
+    height: 260px;
+    min-height: 160px;
+  }
+}

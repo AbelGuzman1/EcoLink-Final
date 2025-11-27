@@ -1,0 +1,112 @@
+.team {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(120deg, #A8E6CF 0%, #B3E0F2 100%);
+  overflow: hidden;
+}
+.team__parallax {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+.team__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.team__title {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2ECC71;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.team__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.team__card {
+  background: transparent;
+  border-radius: 18px;
+  perspective: 1000px;
+  width: 270px;
+  min-width: 220px;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow 0.2s;
+}
+.team__cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s cubic-bezier(.4,2,.6,1);
+  transform-style: preserve-3d;
+}
+.team__card:hover .team__cardInner, .team__card:focus-within .team__cardInner {
+  transform: rotateY(180deg);
+}
+.team__cardFront, .team__cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(30,144,255,0.10);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+}
+.team__cardFront {
+  z-index: 2;
+}
+.team__cardBack {
+  transform: rotateY(180deg);
+  z-index: 3;
+  box-shadow: 0 8px 32px rgba(46,204,113,0.18);
+  background: #f7faf9;
+}
+.team__photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  border: 3px solid #2ECC71;
+}
+.team__name {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1E90FF;
+  margin-bottom: 0.5rem;
+}
+.team__role {
+  font-size: 1rem;
+  color: #2ECC71;
+  margin-bottom: 0.5rem;
+}
+.team__bio {
+  font-size: 0.98rem;
+  color: #222;
+  text-align: center;
+}

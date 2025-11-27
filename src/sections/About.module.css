@@ -1,0 +1,110 @@
+.about__mvvs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 2.2rem 0 1.2rem 0;
+  justify-content: space-between;
+}
+.about__mvvBlock {
+  background: #e3f6fc;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(30,144,255,0.08);
+  padding: 1.2rem 1.3rem 1.1rem 1.3rem;
+  flex: 1 1 180px;
+  min-width: 180px;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.about__mvvTitle {
+  color: #2ECC71;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+.about__mvvText {
+  color: #222;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+.about__mvvList {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: #1E90FF;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.about__differentiator {
+  margin: 2.2rem 0 0.5rem 0;
+  padding: 1.5rem 1.2rem;
+  background: linear-gradient(120deg, #B3E0F2 60%, #A8E6CF 100%);
+  border-radius: 18px;
+  box-shadow: 0 4px 24px #1e90ff18;
+  color: #23272F;
+  font-size: 1.13rem;
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  text-align: left;
+  transition: box-shadow 0.2s, transform 0.2s;
+  cursor: pointer;
+}
+.about__differentiator h3 {
+  color: #2ECC71;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+@media (max-width: 900px) {
+  .about__mvvs {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+  .about__mvvBlock {
+    max-width: 100vw;
+  }
+}
+.about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(120deg, #B3E0F2 0%, #D6F5E3 100%);
+  overflow: hidden;
+}
+.about__parallax {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+.about__content {
+  position: relative;
+  z-index: 2;
+  background: rgba(255,255,255,0.97);
+  border-radius: 24px;
+  padding: 2.5rem 2rem 1.5rem 2rem;
+  max-width: 800px;
+  box-shadow: 0 8px 32px rgba(30,144,255,0.10);
+  margin-top: 60px;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.about__title {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1E90FF;
+  margin-bottom: 1rem;
+}
+.about__text {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+  font-size: 1.15rem;
+  color: #222;
+  line-height: 1.7;
+}
